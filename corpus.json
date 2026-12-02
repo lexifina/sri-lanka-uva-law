@@ -1,0 +1,21 @@
+{
+ "corpus": "lk/uva/acts",
+ "path": "sri-lanka/uva/acts",
+ "acts": 27,
+ "future_branch": "future",
+ "publisher": "Uva Provincial Council",
+ "name": "Uva Province",
+ "code": "LK-8",
+ "language": "en",
+ "coverage": "27 acts, 27 dated versions from 2010-12-02 to 2016-11-09; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2010-12-02",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Uva Provincial Council.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
